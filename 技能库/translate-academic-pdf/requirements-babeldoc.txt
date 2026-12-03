@@ -1,0 +1,5 @@
+# Optional original-layout engine. BabelDOC is licensed AGPL-3.0.
+BabelDOC>=0.6.4,<0.7
+
+# BabelDOC 0.6.4 imports BitStream, removed in bitstring 5.
+bitstring>=4,<5

@@ -1,0 +1,4 @@
+{
+  "For planning, we need to evaluate thousands": "进行规划时，需要在智能体的每个时间步评估数千个动作序列。",
+  "Circles represent stochastic variables": "圆形节点表示随机变量，方形节点表示确定性变量。"
+}

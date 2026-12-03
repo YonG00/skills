@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Translated academic paper">
+  <rect width="64" height="64" rx="14" fill="#1769AA"/>
+  <path d="M17 10h23l9 9v35H17z" fill="#fff"/>
+  <path d="M40 10v10h9" fill="#B9E3FF"/>
+  <path d="M23 28h20M23 35h16M23 42h19" stroke="#1769AA" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="46" cy="45" r="12" fill="#FFB000" stroke="#fff" stroke-width="2"/>
+  <path d="M40 45h12M46 39v12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>

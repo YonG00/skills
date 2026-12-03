@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If this skill helps your work, please cite it."
+title: "Translate Academic PDF: Layout-Preserving Paper Translation Skill"
+type: software
+authors:
+  - given-names: "Yongjian"
+    family-names: "Wang"
+version: 0.1.0
+date-released: 2026-09-03
+license: MIT
+repository-code: "https://github.com/FertayLageeze/translate-academic-pdf"
+url: "https://github.com/FertayLageeze/translate-academic-pdf"

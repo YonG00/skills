@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Translate Academic PDF">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D47A1"/>
+      <stop offset="1" stop-color="#29B6F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <path d="M132 72h184l76 76v292H132z" fill="#fff"/>
+  <path d="M316 72v80h76" fill="#B9E3FF"/>
+  <path d="M180 224h164M180 276h132M180 328h154" stroke="#1769AA" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="370" cy="364" r="92" fill="#FFB000" stroke="#fff" stroke-width="16"/>
+  <path d="M322 364h96M370 316v96" stroke="#fff" stroke-width="24" stroke-linecap="round"/>
+</svg>

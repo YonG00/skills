@@ -1,0 +1,9 @@
+{
+  "recurrent state space model": "循环状态空间模型",
+  "latent state space model": "潜在状态空间模型",
+  "state space model": "状态空间模型",
+  "latent dynamics model": "潜在动力学模型",
+  "circles represent stochastic variables and squares deterministic variables": "圆形节点表示随机变量，方形节点表示确定性变量",
+  "circular in-plane magnet": "圆形面内磁体",
+  "magnetic tunnel junction": "磁隧道结"
+}

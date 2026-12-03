@@ -1,0 +1,10 @@
+interface:
+  display_name: "Academic PDF Translator"
+  short_description: "Translate papers with locked terminology and intact figures"
+  icon_small: "./assets/icon-small.svg"
+  icon_large: "./assets/icon-large.svg"
+  brand_color: "#1769AA"
+  default_prompt: "Use $translate-academic-pdf to replace English academic prose with terminology-consistent Chinese in the original PDF layout while preserving figures, tables, formulas, citations, and page geometry, then run semantic and rendered-page QC."
+
+policy:
+  allow_implicit_invocation: true
